@@ -25,14 +25,36 @@ Paste the ISSUE.md file into a new issue in that repository.
 
 ## Ticket Triage Policy (Current)
 
-We currently triage support tickets using Severity only.
+Use Severity to describe impact and Priority to decide how urgently to act.
 
 ### Severity levels
 - Low means minor annoyance with an easy workaround
 - Medium means a meaningful user impact but workarounds exist
 - High means blocks key workflows or causes data loss
 
+### Priority levels
+| Priority | Meaning | When to act |
+| --- | --- | --- |
+| P0 — Critical | Emergency: widespread outage or ongoing data loss with no safe workaround | Respond immediately; escalate to the on-call engineer |
+| P1 — High | Key workflow blocked or data loss reported, without a P0 emergency | Address next, ahead of planned work |
+| P2 — Normal | Meaningful user impact with a workaround | Schedule in the normal planning cycle |
+| P3 — Low | Minor annoyance with an easy workaround | Backlog; address as capacity allows |
+
+### Severity to default Priority
+| Severity | Default Priority |
+| --- | --- |
+| High | P1 |
+| Medium | P2 |
+| Low | P3 |
+
+Escalate to P0 when the emergency criteria above apply. Record the reason for any priority override.
+
+### How to triage in 60 seconds
+- [ ] Confirm the impact, affected users, and any workaround.
+- [ ] Set Severity using the definitions above.
+- [ ] Set the default Priority from the mapping; check for P0 and explain any override.
+- [ ] Assign an owner and record the next action; escalate P0 immediately.
+
 ### Current rules
-- Triage happens daily
-- High severity should be addressed first
-- We do not currently define priority labels, default ownership, or a fast triage checklist
+- Review incoming tickets daily; do not wait for daily triage for P0 emergencies.
+- Work in priority order: P0 first, then P1, P2, and P3.
